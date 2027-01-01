@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1280" height="260" viewBox="0 0 1280 260" role="img" aria-labelledby="title desc">
-  <title id="title">Richard — Audio DSP &amp; Embedded C</title>
-  <desc id="desc">Audio DSP, embedded C, microphone algorithms and native macOS tools.</desc>
+  <title id="title">Richard — 音频 DSP、嵌入式 C 与原生 macOS 工具</title>
+  <desc id="desc">音频 DSP、嵌入式 C、麦克风算法与原生 macOS 工具。</desc>
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0" stop-color="#071423"/>
@@ -20,10 +20,10 @@
   <rect width="1280" height="260" fill="url(#glow)"/>
   <path d="M0 196 C180 150 300 238 470 190 C640 142 760 232 930 186 C1060 150 1160 170 1280 132" fill="none" stroke="#3aa7ea" stroke-opacity="0.22" stroke-width="2"/>
   <path d="M0 214 C180 168 300 256 470 208 C640 160 760 250 930 204 C1060 168 1160 188 1280 150" fill="none" stroke="#7fd4ff" stroke-opacity="0.12" stroke-width="1.5"/>
-  <g font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">
-    <text x="78" y="122" fill="#e9f5ff" font-size="62" font-weight="700" letter-spacing="10">RICHARD</text>
-    <text x="82" y="164" fill="#9cc7e8" font-size="22" font-weight="500" letter-spacing="2">AUDIO DSP  ·  EMBEDDED C  ·  MACOS TOOLS</text>
-    <text x="82" y="202" fill="#6f9cc0" font-size="17" font-weight="400">Microphone algorithms / codec optimization / audio effect &amp; device engineering</text>
+  <g font-family="-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei','Segoe UI',Helvetica,Arial,sans-serif">
+    <text x="78" y="120" fill="#e9f5ff" font-size="62" font-weight="700" letter-spacing="10">RICHARD</text>
+    <text x="82" y="164" fill="#9cc7e8" font-size="24" font-weight="500" letter-spacing="2">音频 DSP  ·  嵌入式 C  ·  原生 macOS 工具</text>
+    <text x="82" y="202" fill="#6f9cc0" font-size="17" font-weight="400">麦克风算法 / 编解码优化 / 音频效果与设备工程</text>
   </g>
   <g transform="translate(1080 88)" fill="none" stroke="#7fd4ff" stroke-opacity="0.55" stroke-width="3" stroke-linecap="round">
     <rect x="0" y="0" width="118" height="86" rx="14"/>
