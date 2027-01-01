@@ -1,6 +1,6 @@
 <p align="center">
   <a href="https://github.com/lianeskepple-design">
-    <img src="assets/profile-banner.svg" width="100%" alt="Richard｜在采样点之间，构建可靠的声音。音频 DSP · 嵌入式 C · 原生 macOS 工具">
+    <img src="assets/hero.svg" width="100%" alt="Richard｜在采样点之间，构建可靠的声音。音频 DSP · 嵌入式 C · 原生 macOS 工具">
   </a>
 </p>
 
