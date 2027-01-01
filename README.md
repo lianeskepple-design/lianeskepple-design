@@ -1,51 +1,60 @@
 <p align="center">
-  <img src="assets/profile-banner.svg" width="100%" alt="Richard — 音频 DSP · 嵌入式 C · 原生 macOS 工具">
-</p>
-
-<h1 align="center">你好，我是 Richard</h1>
-
-<p align="center">
-  <strong>音频 DSP · 嵌入式 C · 原生 macOS 工具</strong><br>
-  专注于做实用、可靠、可验证的音频算法与开发者工具。
+  <a href="https://github.com/lianeskepple-design">
+    <img src="assets/profile-banner.svg" width="100%" alt="Richard｜在采样点之间，构建可靠的声音。音频 DSP · 嵌入式 C · 原生 macOS 工具">
+  </a>
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/音频%20DSP-C99%20%2F%20C11-0a1b2e?style=flat-square" alt="音频 DSP C99/C11">
-  <img src="https://img.shields.io/badge/嵌入式-FP32%20DSP-113658?style=flat-square" alt="嵌入式 FP32 DSP">
-  <img src="https://img.shields.io/badge/macOS-Swift%20%2F%20AppKit-0c2944?style=flat-square" alt="macOS Swift AppKit">
-  <img src="https://img.shields.io/badge/Python-自动化与验证-3aa7ea?style=flat-square" alt="Python 自动化与验证">
+  <img src="https://img.shields.io/badge/音频%20DSP-113A56?style=flat-square" alt="音频 DSP">
+  <img src="https://img.shields.io/badge/C99%20%2F%20C11-113A56?style=flat-square&logo=c&logoColor=9CE8FF" alt="ISO C99 / C11">
+  <img src="https://img.shields.io/badge/FP32%20DSP-113A56?style=flat-square" alt="FP32 DSP">
+  <img src="https://img.shields.io/badge/Swift%20%2F%20AppKit-113A56?style=flat-square&logo=swift&logoColor=9CE8FF" alt="Swift / AppKit">
+  <img src="https://img.shields.io/badge/Python-113A56?style=flat-square&logo=python&logoColor=9CE8FF" alt="Python">
+  <img src="https://img.shields.io/badge/macOS-113A56?style=flat-square&logo=apple&logoColor=9CE8FF" alt="macOS">
 </p>
 
----
+## 关于我
 
-## 工作方向
+我专注于**音频算法**与**开发者工具**：从参考模型、数值验证，到可移植的 C 实现，也做本地优先的原生 macOS 应用。
 
-| 方向 | 具体内容 |
+比起堆叠功能，我更在意一件事：**它是否足够正确、清晰，并且能长期维护。**
+
+## 关注方向
+
+| 方向 | 我在做什么 |
 | :--- | :--- |
-| **音频 DSP** | 麦克风处理链、动态控制、均衡、降噪、编解码相关 DSP 与音频效果算法 |
-| **嵌入式 C** | 可移植的 ISO C99 / C11 实现，显式状态管理，无隐藏内存分配，主机侧验证与跨平台移植 |
-| **音频工程** | 参考模型、数值对比、回归测试、Sanitizer 检查与面向性能的调优 |
-| **macOS 工具** | 原生 Swift / AppKit 工具，本地优先的工作流与注重隐私的设计 |
+| **音频 DSP** | 麦克风处理链、动态控制、均衡、降噪、编解码相关 DSP 与音频效果算法。 |
+| **嵌入式 C** | 可移植的 ISO C99 / C11 实现：显式状态、无隐藏内存分配，从主机验证到跨平台移植。 |
+| **音频工程** | 参考模型、数值对比、回归测试、Sanitizer 检查，以及面向真实性能的调优。 |
+| **macOS 工具** | 原生 Swift / AppKit，本地优先的工作流与注重隐私的设计。 |
 
 ## 精选项目
 
-### [PinSnap](https://github.com/lianeskepple-design/PinSnap)
+<p align="center">
+  <a href="https://github.com/lianeskepple-design/PinSnap">
+    <img src="assets/pinsnap-showcase.svg" width="100%" alt="PinSnap 功能示意：原生 macOS 截图与悬浮贴图工具，支持全局快捷键、原位置贴图、离线 OCR 与手动滚动长截图">
+  </a>
+</p>
 
-原生 macOS 截图与贴图工具，支持标注、离线 OCR 与手动滚动长截图。Swift / AppKit，macOS 15.2 及以上，本地处理，MIT 许可。
+**PinSnap** 是一个原生 macOS 截图与悬浮贴图工具：截图后可原位置贴图，支持标注、撤销、Apple Vision 中英文离线 OCR，以及手动滚动长截图。Swift / AppKit、macOS 15.2+、本地处理、MIT 许可。
 
-- 全局快捷键完成截图、原位置贴图与标注
-- 基于 Apple Vision 的中英文 OCR
-- 手动滚动截图与图像拼接
-- 截图仅在本地处理，不上传
+## 工程原则
 
-## 工程习惯
+| 原则 | 做法 |
+| :--- | :--- |
+| **01 · 正确性优先** | 先用小而确定的测试、边界用例与 Sanitizer 证明行为，再谈性能。 |
+| **02 · 接口简洁** | 显式状态、清晰的所有权与最小依赖，让标准 C 模块容易集成和移植。 |
+| **03 · 证据可复现** | 每个结论尽量对应一条命令、一次测量或一份可对比的参考结果。 |
+| **04 · 安静工程** | 把复杂度留在实现里，把清晰留给使用者。 |
 
-- **正确性优先**：先写小而确定的测试、边界用例并跑 Sanitizer，再谈调优。
-- **接口简洁**：标准 C 模块使用显式状态与清晰的所有权。
-- **证据可复现**：每个结论尽量对应一条命令、一次测量或一份参考结果。
-- **安静工程**：优先清晰的代码与有用的文档，减少噪音。
+---
 
 <p align="center">
-  <a href="https://github.com/lianeskepple-design?tab=repositories"><strong>全部仓库</strong></a> ·
+  <sub>把声音变成代码，把工程做得可靠。</sub>
+</p>
+
+<p align="center">
+  <a href="https://github.com/lianeskepple-design?tab=repositories"><strong>全部仓库</strong></a>
+  &nbsp;·&nbsp;
   <a href="https://github.com/lianeskepple-design/PinSnap"><strong>PinSnap</strong></a>
 </p>

@@ -1,0 +1,192 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="520" viewBox="0 0 1280 520" role="img" aria-labelledby="cardTitle cardDesc">
+  <title id="cardTitle">PinSnap — 原生 macOS 截图与悬浮贴图工具</title>
+  <desc id="cardDesc">PinSnap 功能示意插画：截屏之后，画面还可以继续用。支持标注、离线 OCR 与手动滚动长截图，Swift / AppKit，本地处理，MIT 许可。</desc>
+  <defs>
+    <linearGradient id="cardBg" x1="0" y1="0" x2="1280" y2="520" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#050F1D"/>
+      <stop offset="0.52" stop-color="#071B30"/>
+      <stop offset="1" stop-color="#0B2A45"/>
+    </linearGradient>
+    <radialGradient id="cardCyan" cx="1000" cy="238" r="355" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#2AB9F2" stop-opacity="0.22"/>
+      <stop offset="0.6" stop-color="#2AB9F2" stop-opacity="0.06"/>
+      <stop offset="1" stop-color="#2AB9F2" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="cardWarm" cx="128" cy="482" r="300" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#FFB454" stop-opacity="0.1"/>
+      <stop offset="1" stop-color="#FFB454" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="titleFill" x1="72" y1="112" x2="360" y2="180" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset="0.55" stop-color="#DDF4FF"/>
+      <stop offset="1" stop-color="#8FE0FF"/>
+    </linearGradient>
+    <linearGradient id="ctaFill" x1="72" y1="404" x2="308" y2="452" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#3DC7F2"/>
+      <stop offset="1" stop-color="#79E8D5"/>
+    </linearGradient>
+    <linearGradient id="winBody" x1="696" y1="106" x2="1200" y2="452" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#0E314A"/>
+      <stop offset="0.55" stop-color="#0B253B"/>
+      <stop offset="1" stop-color="#081A2C"/>
+    </linearGradient>
+    <linearGradient id="selBg" x1="738" y1="150" x2="974" y2="310" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#175272"/>
+      <stop offset="1" stop-color="#0E3049"/>
+    </linearGradient>
+    <linearGradient id="pinImage" x1="1008" y1="170" x2="1168" y2="264" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#135B84"/>
+      <stop offset="0.55" stop-color="#217F9E"/>
+      <stop offset="1" stop-color="#3BC3C2"/>
+    </linearGradient>
+    <pattern id="cardDots" width="28" height="28" patternUnits="userSpaceOnUse">
+      <circle cx="1.5" cy="1.5" r="1.2" fill="#9ED8FF" fill-opacity="0.095"/>
+    </pattern>
+    <pattern id="cardLines" width="64" height="64" patternUnits="userSpaceOnUse">
+      <path d="M64 0H0V64" fill="none" stroke="#8FD7FF" stroke-opacity="0.03" stroke-width="1"/>
+    </pattern>
+    <clipPath id="cardClip"><rect width="1280" height="520" rx="32"/></clipPath>
+    <clipPath id="winClip"><rect x="696" y="64" width="504" height="388" rx="20"/></clipPath>
+    <clipPath id="selClip"><rect x="738" y="150" width="236" height="160" rx="5"/></clipPath>
+  </defs>
+
+  <g clip-path="url(#cardClip)">
+    <rect width="1280" height="520" fill="url(#cardBg)"/>
+    <rect width="1280" height="520" fill="url(#cardLines)"/>
+    <rect width="1280" height="520" fill="url(#cardDots)"/>
+    <rect width="1280" height="520" fill="url(#cardCyan)"/>
+    <rect width="1280" height="520" fill="url(#cardWarm)"/>
+
+    <!-- left copy -->
+    <rect x="72" y="56" width="112" height="32" rx="16" fill="#0C2B44" stroke="#2A6C8E" stroke-opacity="0.9"/>
+    <text x="128" y="77" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="600" letter-spacing="1" fill="#9CE8FF">精选项目</text>
+    <text x="200" y="77" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="13" font-weight="500" letter-spacing="2.2" fill="#5E93B3">FEATURED PROJECT / 01</text>
+
+    <text x="70" y="172" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="80" font-weight="800" letter-spacing="-2" fill="url(#titleFill)">PinSnap</text>
+    <text x="73" y="226" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="29" font-weight="600" letter-spacing="0.8" fill="#ECF8FF">截屏之后，画面还可以继续用。</text>
+    <text x="73" y="272" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="19" font-weight="400" fill="#9BBFD8">原生 macOS 截图与悬浮贴图工具，</text>
+    <text x="73" y="300" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="19" font-weight="400" fill="#9BBFD8">支持标注、离线 OCR 与手动滚动长截图。</text>
+
+    <text x="74" y="330" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="13.2" font-weight="500" letter-spacing="1.6" fill="#6FA6C6">SWIFT / APPKIT  ·  MACOS 15.2+  ·  MIT</text>
+
+    <!-- feature chips -->
+    <g font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14.5" font-weight="500" fill="#BBDEF3">
+      <rect x="72" y="348" width="104" height="32" rx="16" fill="#0B263D" stroke="#275E7D" stroke-opacity="0.9"/>
+      <text x="124" y="369" text-anchor="middle">全局快捷键</text>
+      <rect x="186" y="348" width="104" height="32" rx="16" fill="#0B263D" stroke="#275E7D" stroke-opacity="0.9"/>
+      <text x="238" y="369" text-anchor="middle">原位置贴图</text>
+      <rect x="300" y="348" width="96" height="32" rx="16" fill="#0B263D" stroke="#275E7D" stroke-opacity="0.9"/>
+      <text x="348" y="369" text-anchor="middle">离线 OCR</text>
+      <rect x="406" y="348" width="104" height="32" rx="16" fill="#0B263D" stroke="#275E7D" stroke-opacity="0.9"/>
+      <text x="458" y="369" text-anchor="middle">滚动长截图</text>
+    </g>
+
+    <!-- CTA -->
+    <rect x="72" y="406" width="240" height="48" rx="12" fill="url(#ctaFill)"/>
+    <text x="192" y="437" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17" font-weight="700" fill="#041521">在 GitHub 查看  ↗</text>
+
+    <text x="74" y="490" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="400" letter-spacing="0.3" fill="#6F95B0">本地处理，不上传截图 · 支持 Apple Silicon 与 Intel</text>
+
+    <!-- right: stylised PinSnap workspace -->
+    <circle cx="982" cy="262" r="294" fill="none" stroke="#7FD4FF" stroke-opacity="0.05" stroke-width="1.4"/>
+    <circle cx="982" cy="262" r="238" fill="none" stroke="#7FD4FF" stroke-opacity="0.06" stroke-width="1.4" stroke-dasharray="2 10" stroke-linecap="round"/>
+
+    <rect x="706" y="76" width="504" height="388" rx="22" fill="#020812" fill-opacity="0.32"/>
+    <g clip-path="url(#winClip)">
+      <rect x="696" y="64" width="504" height="388" fill="url(#winBody)"/>
+
+      <!-- abstract desktop wallpaper -->
+      <circle cx="1118" cy="172" r="98" fill="#26B6DF" fill-opacity="0.11"/>
+      <circle cx="1118" cy="172" r="61" fill="none" stroke="#74DDFF" stroke-opacity="0.14" stroke-width="18"/>
+      <circle cx="752" cy="402" r="118" fill="#22B8A0" fill-opacity="0.07"/>
+      <path d="M696 310 C790 244 862 372 954 314 C1046 256 1104 312 1200 248 V452 H696 Z" fill="#1B7AA0" fill-opacity="0.09"/>
+      <g stroke="#8EDFFF" stroke-opacity="0.07" stroke-width="1">
+        <line x1="696" y1="362" x2="1200" y2="362"/>
+        <line x1="696" y1="408" x2="1200" y2="408"/>
+        <line x1="822" y1="106" x2="822" y2="452"/>
+        <line x1="948" y1="106" x2="948" y2="452"/>
+        <line x1="1074" y1="106" x2="1074" y2="452"/>
+      </g>
+
+      <!-- dim everything outside the selection -->
+      <rect x="696" y="106" width="504" height="346" fill="#020B14" fill-opacity="0.34"/>
+
+      <!-- selection content -->
+      <g clip-path="url(#selClip)">
+        <rect x="738" y="150" width="236" height="160" fill="url(#selBg)"/>
+        <circle cx="958" cy="172" r="66" fill="#3BC9EA" fill-opacity="0.09"/>
+        <rect x="755" y="172" width="204" height="122" rx="11" fill="#020B14" fill-opacity="0.28"/>
+        <rect x="755" y="168" width="200" height="118" rx="10" fill="#F2F8FC"/>
+        <circle cx="770" cy="185" r="3.4" fill="#22B8E6"/>
+        <text x="780" y="189" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="9.5" font-weight="700" letter-spacing="0.7" fill="#466A82">RECORDING 01</text>
+        <text x="944" y="189" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="8.8" font-weight="500" fill="#7E9AAC">48 kHz</text>
+        <rect x="770.0" y="221.0" width="3.2" height="10" rx="1.6" fill="#4CC9E8"/><rect x="777.4" y="217.0" width="3.2" height="18" rx="1.6" fill="#2AB4DF"/><rect x="784.7" y="211.0" width="3.2" height="30" rx="1.6" fill="#2AB4DF"/><rect x="792.0" y="215.0" width="3.2" height="22" rx="1.6" fill="#4CC9E8"/><rect x="799.4" y="205.0" width="3.2" height="42" rx="1.6" fill="#2AB4DF"/><rect x="806.8" y="209.0" width="3.2" height="34" rx="1.6" fill="#2AB4DF"/><rect x="814.1" y="199.0" width="3.2" height="54" rx="1.6" fill="#4CC9E8"/><rect x="821.5" y="207.0" width="3.2" height="38" rx="1.6" fill="#2AB4DF"/><rect x="828.8" y="213.0" width="3.2" height="26" rx="1.6" fill="#2AB4DF"/><rect x="836.1" y="203.0" width="3.2" height="46" rx="1.6" fill="#4CC9E8"/><rect x="843.5" y="197.0" width="3.2" height="58" rx="1.6" fill="#2AB4DF"/><rect x="850.9" y="206.0" width="3.2" height="40" rx="1.6" fill="#2AB4DF"/><rect x="858.2" y="211.0" width="3.2" height="30" rx="1.6" fill="#4CC9E8"/><rect x="865.5" y="215.0" width="3.2" height="22" rx="1.6" fill="#2AB4DF"/><rect x="872.9" y="205.0" width="3.2" height="42" rx="1.6" fill="#2AB4DF"/><rect x="880.2" y="209.0" width="3.2" height="34" rx="1.6" fill="#4CC9E8"/><rect x="887.6" y="201.0" width="3.2" height="50" rx="1.6" fill="#2AB4DF"/><rect x="895.0" y="212.0" width="3.2" height="28" rx="1.6" fill="#2AB4DF"/><rect x="902.3" y="216.0" width="3.2" height="20" rx="1.6" fill="#4CC9E8"/><rect x="909.6" y="210.0" width="3.2" height="32" rx="1.6" fill="#2AB4DF"/><rect x="917.0" y="217.0" width="3.2" height="18" rx="1.6" fill="#2AB4DF"/><rect x="924.4" y="220.0" width="3.2" height="12" rx="1.6" fill="#4CC9E8"/>
+        <text x="770" y="274" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="8.4" font-weight="600" letter-spacing="0.8" fill="#7D9AAA">VOICE MEMO · FP32</text>
+        <!-- small play triangle on the right of the note card -->
+        <circle cx="929" cy="264" r="12" fill="#E3F3FA"/>
+        <path d="M925.5 258.5 L934 264 L925.5 269.5 Z" fill="#1D9CCB"/>
+      </g>
+      <rect x="738" y="150" width="236" height="160" rx="5" fill="none" stroke="#5FD8FF" stroke-width="2.2"/>
+      <g fill="#F4FCFF" stroke="#57D7FF" stroke-width="1.8">
+        <rect x="733.5" y="145.5" width="9" height="9" rx="2"/>
+        <rect x="969.5" y="145.5" width="9" height="9" rx="2"/>
+        <rect x="733.5" y="305.5" width="9" height="9" rx="2"/>
+        <rect x="969.5" y="305.5" width="9" height="9" rx="2"/>
+      </g>
+      <rect x="738" y="122" width="54" height="22" rx="6" fill="#6DE0FF"/>
+      <text x="765" y="137" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#041521">截图选区</text>
+
+      <!-- annotation toolbar -->
+      <rect x="756" y="330" width="188" height="40" rx="20" fill="#071C2E" fill-opacity="0.55"/>
+      <rect x="754" y="326" width="188" height="40" rx="20" fill="#0C263C" stroke="#2B6687" stroke-opacity="0.95"/>
+      <g fill="none" stroke="#B9E5FF" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+        <rect x="784" y="338" width="12" height="12" rx="2"/>
+        <circle cx="823" cy="344" r="6"/>
+        <path d="M848 349 L860 337 M852 337 H860 V345"/>
+        <path d="M879 349 L889 339 L895 345 L885 355 Z"/>
+      </g>
+      <text x="918" y="350" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17" font-weight="700" fill="#B9E5FF">T</text>
+
+      <!-- pinned floating image -->
+      <g transform="rotate(3 1088 234)">
+        <rect x="1005" y="173" width="176" height="142" rx="14" fill="#010710" fill-opacity="0.32"/>
+        <rect x="1000" y="164" width="176" height="142" rx="14" fill="#F4FAFF"/>
+        <rect x="1008" y="172" width="160" height="92" rx="8" fill="url(#pinImage)"/>
+        <g opacity="0.95"><rect x="1020.0" y="212.0" width="3.4" height="8" rx="1.7" fill="#FFFFFF" fill-opacity="0.73"/><rect x="1028.1" y="209.0" width="3.4" height="14" rx="1.7" fill="#FFFFFF" fill-opacity="0.84"/><rect x="1036.2" y="203.0" width="3.4" height="26" rx="1.7" fill="#FFFFFF" fill-opacity="0.90"/><rect x="1044.3" y="207.0" width="3.4" height="18" rx="1.7" fill="#FFFFFF" fill-opacity="0.88"/><rect x="1052.4" y="198.0" width="3.4" height="36" rx="1.7" fill="#FFFFFF" fill-opacity="0.78"/><rect x="1060.5" y="193.0" width="3.4" height="46" rx="1.7" fill="#FFFFFF" fill-opacity="0.66"/><rect x="1068.6" y="201.0" width="3.4" height="30" rx="1.7" fill="#FFFFFF" fill-opacity="0.57"/><rect x="1076.7" y="205.0" width="3.4" height="22" rx="1.7" fill="#FFFFFF" fill-opacity="0.55"/><rect x="1084.8" y="196.0" width="3.4" height="40" rx="1.7" fill="#FFFFFF" fill-opacity="0.61"/><rect x="1092.9" y="200.0" width="3.4" height="32" rx="1.7" fill="#FFFFFF" fill-opacity="0.73"/><rect x="1101.0" y="191.0" width="3.4" height="50" rx="1.7" fill="#FFFFFF" fill-opacity="0.84"/><rect x="1109.1" y="197.0" width="3.4" height="38" rx="1.7" fill="#FFFFFF" fill-opacity="0.90"/><rect x="1117.2" y="204.0" width="3.4" height="24" rx="1.7" fill="#FFFFFF" fill-opacity="0.87"/><rect x="1125.3" y="194.0" width="3.4" height="44" rx="1.7" fill="#FFFFFF" fill-opacity="0.78"/><rect x="1133.4" y="199.0" width="3.4" height="34" rx="1.7" fill="#FFFFFF" fill-opacity="0.66"/><rect x="1141.5" y="206.0" width="3.4" height="20" rx="1.7" fill="#FFFFFF" fill-opacity="0.57"/><rect x="1149.6" y="208.0" width="3.4" height="16" rx="1.7" fill="#FFFFFF" fill-opacity="0.55"/><rect x="1157.7" y="211.0" width="3.4" height="10" rx="1.7" fill="#FFFFFF" fill-opacity="0.62"/></g>
+        <line x1="1008" y1="218.5" x2="1168" y2="218.5" stroke="#FFFFFF" stroke-opacity="0.16"/>
+        <circle cx="1019" cy="284" r="3.2" fill="#1FA4D3"/>
+        <text x="1029" y="288" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.4" font-weight="600" fill="#123751">已贴图 · 保持原位置</text>
+        <rect x="1124" y="151" width="58" height="25" rx="12.5" fill="#FFB65C"/>
+        <text x="1153" y="168" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#1C1304">浮窗</text>
+      </g>
+
+      <!-- OCR chip -->
+      <rect x="1002" y="340" width="166" height="40" rx="20" fill="#071C2E" fill-opacity="0.55"/>
+      <rect x="1000" y="336" width="166" height="40" rx="20" fill="#0C263C" stroke="#2B6687" stroke-opacity="0.95"/>
+      <rect x="1015" y="347" width="22" height="18" rx="4" fill="#123D57" stroke="#57D7FF" stroke-opacity="0.75" stroke-width="1.2"/>
+      <text x="1026" y="360.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="9.5" font-weight="700" fill="#8BE6FF">Aa</text>
+      <text x="1048" y="361" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="500" fill="#B9DDF4">离线 OCR · 中英</text>
+
+      <!-- app status strip -->
+      <rect x="696" y="410" width="504" height="42" fill="#061421" fill-opacity="0.72"/>
+      <line x1="696" y1="410" x2="1200" y2="410" stroke="#8FD7FF" stroke-opacity="0.1"/>
+      <circle cx="722" cy="431" r="3.1" fill="#66E8CB"/>
+      <text x="734" y="435" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="500" letter-spacing="0.3" fill="#7AA9C5">本地处理 · 截图不上传</text>
+      <text x="1176" y="435" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="11.3" font-weight="500" letter-spacing="0.8" fill="#5889A8">F1 截图  ·  F3 贴图</text>
+
+      <!-- title bar -->
+      <path d="M696 106 V84 A20 20 0 0 1 716 64 H1180 A20 20 0 0 1 1200 84 V106 Z" fill="#102B44" fill-opacity="0.96"/>
+      <line x1="696" y1="106" x2="1200" y2="106" stroke="#8FD7FF" stroke-opacity="0.11"/>
+      <circle cx="720" cy="85" r="5" fill="#FF6B6B" fill-opacity="0.9"/>
+      <circle cx="740" cy="85" r="5" fill="#FFD166" fill-opacity="0.9"/>
+      <circle cx="760" cy="85" r="5" fill="#4ADE80" fill-opacity="0.9"/>
+      <text x="948" y="89.5" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="600" letter-spacing="0.5" fill="#8FB6D4">PinSnap</text>
+      <g stroke="#6EA0BF" stroke-opacity="0.65" stroke-width="1.5" stroke-linecap="round">
+        <line x1="1162" y1="82" x2="1176" y2="82"/>
+        <line x1="1162" y1="88" x2="1172" y2="88"/>
+      </g>
+    </g>
+    <rect x="696" y="64" width="504" height="388" rx="20" fill="none" stroke="#2C6C8F" stroke-opacity="0.9"/>
+    <path d="M716 64.6 H1180" stroke="#A6E4FF" stroke-opacity="0.24" stroke-width="1.2"/>
+  </g>
+</svg>

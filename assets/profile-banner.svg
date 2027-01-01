@@ -1,33 +1,123 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="260" viewBox="0 0 1280 260" role="img" aria-labelledby="title desc">
-  <title id="title">Richard — 音频 DSP、嵌入式 C 与原生 macOS 工具</title>
-  <desc id="desc">音频 DSP、嵌入式 C、麦克风算法与原生 macOS 工具。</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="420" viewBox="0 0 1280 420" role="img" aria-labelledby="heroTitle heroDesc">
+  <title id="heroTitle">Richard — 音频 DSP · 嵌入式 C · 原生 macOS 工具</title>
+  <desc id="heroDesc">在采样点之间，构建可靠的声音。</desc>
   <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#071423"/>
-      <stop offset="0.55" stop-color="#0f304f"/>
-      <stop offset="1" stop-color="#0a2540"/>
+    <linearGradient id="bg" x1="0" y1="0" x2="1280" y2="420" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#040C18"/>
+      <stop offset="0.55" stop-color="#071A2E"/>
+      <stop offset="1" stop-color="#0A2742"/>
     </linearGradient>
-    <radialGradient id="glow" cx="0.78" cy="0.25" r="0.75">
-      <stop offset="0" stop-color="#3aa7ea" stop-opacity="0.28"/>
-      <stop offset="1" stop-color="#3aa7ea" stop-opacity="0"/>
+    <radialGradient id="cyanGlow" cx="992" cy="196" r="345" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#2AB9F2" stop-opacity="0.26"/>
+      <stop offset="0.55" stop-color="#2AB9F2" stop-opacity="0.08"/>
+      <stop offset="1" stop-color="#2AB9F2" stop-opacity="0"/>
     </radialGradient>
-    <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse">
-      <path d="M48 0H0V48" fill="none" stroke="#ffffff" stroke-opacity="0.045" stroke-width="1"/>
+    <radialGradient id="warmGlow" cx="1110" cy="386" r="300" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#FFB454" stop-opacity="0.11"/>
+      <stop offset="1" stop-color="#FFB454" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="nameFill" x1="72" y1="92" x2="470" y2="190" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset="0.55" stop-color="#DDF4FF"/>
+      <stop offset="1" stop-color="#86DAFF"/>
+    </linearGradient>
+    <linearGradient id="panelBg" x1="684" y1="72" x2="1208" y2="350" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#0C253E"/>
+      <stop offset="1" stop-color="#05111F"/>
+    </linearGradient>
+    <linearGradient id="waveStroke" x1="714" y1="220" x2="1182" y2="220" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#2A9FD8"/>
+      <stop offset="0.48" stop-color="#7CE8FF"/>
+      <stop offset="0.8" stop-color="#7CF0D1"/>
+      <stop offset="1" stop-color="#F3C46A"/>
+    </linearGradient>
+    <pattern id="dots" width="28" height="28" patternUnits="userSpaceOnUse">
+      <circle cx="1.5" cy="1.5" r="1.2" fill="#9ED8FF" fill-opacity="0.11"/>
     </pattern>
+    <pattern id="fineLines" width="56" height="56" patternUnits="userSpaceOnUse">
+      <path d="M56 0H0V56" fill="none" stroke="#8FD7FF" stroke-opacity="0.035" stroke-width="1"/>
+    </pattern>
+    <clipPath id="heroClip"><rect width="1280" height="420" rx="32"/></clipPath>
+    <clipPath id="panelClip"><rect x="684" y="72" width="524" height="278" rx="22"/></clipPath>
   </defs>
-  <rect width="1280" height="260" fill="url(#bg)"/>
-  <rect width="1280" height="260" fill="url(#grid)"/>
-  <rect width="1280" height="260" fill="url(#glow)"/>
-  <path d="M0 196 C180 150 300 238 470 190 C640 142 760 232 930 186 C1060 150 1160 170 1280 132" fill="none" stroke="#3aa7ea" stroke-opacity="0.22" stroke-width="2"/>
-  <path d="M0 214 C180 168 300 256 470 208 C640 160 760 250 930 204 C1060 168 1160 188 1280 150" fill="none" stroke="#7fd4ff" stroke-opacity="0.12" stroke-width="1.5"/>
-  <g font-family="-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei','Segoe UI',Helvetica,Arial,sans-serif">
-    <text x="78" y="120" fill="#e9f5ff" font-size="62" font-weight="700" letter-spacing="10">RICHARD</text>
-    <text x="82" y="164" fill="#9cc7e8" font-size="24" font-weight="500" letter-spacing="2">音频 DSP  ·  嵌入式 C  ·  原生 macOS 工具</text>
-    <text x="82" y="202" fill="#6f9cc0" font-size="17" font-weight="400">麦克风算法 / 编解码优化 / 音频效果与设备工程</text>
-  </g>
-  <g transform="translate(1080 88)" fill="none" stroke="#7fd4ff" stroke-opacity="0.55" stroke-width="3" stroke-linecap="round">
-    <rect x="0" y="0" width="118" height="86" rx="14"/>
-    <path d="M24 43 H38 M48 43 H62 M72 43 H86"/>
-    <path d="M28 43 V31 M56 43 V55 M84 43 V31" stroke-opacity="0.35" stroke-width="2"/>
+
+  <g clip-path="url(#heroClip)">
+    <rect width="1280" height="420" fill="url(#bg)"/>
+    <rect width="1280" height="420" fill="url(#fineLines)"/>
+    <rect width="1280" height="420" fill="url(#dots)"/>
+    <rect width="1280" height="420" fill="url(#cyanGlow)"/>
+    <rect width="1280" height="420" fill="url(#warmGlow)"/>
+
+    <!-- signal rings behind the monitor -->
+    <g fill="none" stroke="#7FD4FF">
+      <circle cx="992" cy="208" r="294" stroke-opacity="0.045" stroke-width="1.4"/>
+      <circle cx="992" cy="208" r="244" stroke-opacity="0.055" stroke-width="1.4" stroke-dasharray="2 10" stroke-linecap="round"/>
+      <circle cx="992" cy="208" r="194" stroke-opacity="0.07" stroke-width="1.4"/>
+    </g>
+
+    <!-- left identity block -->
+    <circle cx="83" cy="79" r="4" fill="#57D7FF"/>
+    <circle cx="83" cy="79" r="8" fill="none" stroke="#57D7FF" stroke-opacity="0.28"/>
+    <text x="100" y="85" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="15.5" font-weight="600" letter-spacing="3.2" fill="#7FD4FF">AUDIO DSP / EMBEDDED C / MACOS</text>
+
+    <text x="70" y="190" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="98" font-weight="800" letter-spacing="-2.5" fill="url(#nameFill)">Richard</text>
+
+    <text x="76" y="248" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="33" font-weight="600" letter-spacing="1.2" fill="#ECF8FF">在采样点之间，构建可靠的声音。</text>
+    <text x="76" y="290" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="20" font-weight="400" letter-spacing="1.4" fill="#8FBAD9">音频算法 · 嵌入式 C · 原生 macOS 工具</text>
+
+    <!-- capability chips -->
+    <g font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="14.5" font-weight="600" letter-spacing="1.1" fill="#B9DDF4">
+      <rect x="76" y="330" width="168" height="38" rx="19" fill="#0A233A" fill-opacity="0.78" stroke="#2C668A" stroke-opacity="0.8"/>
+      <text x="160" y="355" text-anchor="middle">ISO C99 / C11</text>
+      <rect x="258" y="330" width="128" height="38" rx="19" fill="#0A233A" fill-opacity="0.78" stroke="#2C668A" stroke-opacity="0.8"/>
+      <text x="322" y="355" text-anchor="middle">FP32 DSP</text>
+      <rect x="400" y="330" width="182" height="38" rx="19" fill="#0A233A" fill-opacity="0.78" stroke="#2C668A" stroke-opacity="0.8"/>
+      <text x="491" y="355" text-anchor="middle">SWIFT / APPKIT</text>
+    </g>
+
+    <!-- signal monitor panel -->
+    <rect x="692" y="82" width="524" height="278" rx="24" fill="#020812" fill-opacity="0.35"/>
+    <rect x="684" y="72" width="524" height="278" rx="22" fill="url(#panelBg)" stroke="#245F82" stroke-opacity="0.9"/>
+    <path d="M706 72.7 H1186" stroke="#A6E4FF" stroke-opacity="0.28" stroke-width="1.2"/>
+
+    <g clip-path="url(#panelClip)">
+      <rect x="684" y="72" width="524" height="54" fill="#0D2B47" fill-opacity="0.55"/>
+      <circle cx="712" cy="101" r="4.6" fill="#54C9F5" fill-opacity="0.92"/>
+      <circle cx="732" cy="101" r="4.6" fill="#2CA58D" fill-opacity="0.92"/>
+      <circle cx="752" cy="101" r="4.6" fill="#F3B85B" fill-opacity="0.9"/>
+      <text x="776" y="106" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="12.8" font-weight="600" letter-spacing="1.8" fill="#7FB4D4">SIGNAL MONITOR</text>
+      <text x="1184" y="106" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="12.5" font-weight="500" letter-spacing="1.4" fill="#568BAC">FP32 · 48 kHz</text>
+      <line x1="704" y1="124" x2="1188" y2="124" stroke="#8DD8FF" stroke-opacity="0.12"/>
+
+      <!-- plot grid -->
+      <g stroke="#8DD8FF" stroke-width="1">
+        <line x1="706" y1="148" x2="1186" y2="148" stroke-opacity="0.06"/>
+        <line x1="706" y1="172" x2="1186" y2="172" stroke-opacity="0.06"/>
+        <line x1="706" y1="196" x2="1186" y2="196" stroke-opacity="0.06"/>
+        <line x1="706" y1="220" x2="1186" y2="220" stroke-opacity="0.14"/>
+        <line x1="706" y1="244" x2="1186" y2="244" stroke-opacity="0.06"/>
+        <line x1="706" y1="268" x2="1186" y2="268" stroke-opacity="0.06"/>
+        <line x1="706" y1="292" x2="1186" y2="292" stroke-opacity="0.06"/>
+      </g>
+      <g stroke="#8DD8FF" stroke-opacity="0.045" stroke-width="1">
+        <line x1="764" y1="136" x2="764" y2="304"/>
+        <line x1="824" y1="136" x2="824" y2="304"/>
+        <line x1="884" y1="136" x2="884" y2="304"/>
+        <line x1="944" y1="136" x2="944" y2="304"/>
+        <line x1="1004" y1="136" x2="1004" y2="304"/>
+        <line x1="1064" y1="136" x2="1064" y2="304"/>
+        <line x1="1124" y1="136" x2="1124" y2="304"/>
+      </g>
+      <path d="M 716.0 214.5 L 718.6 212.5 L 721.2 211.7 L 723.8 212.2 L 726.4 213.5 L 729.0 214.6 L 731.6 215.0 L 734.1 214.8 L 736.7 214.3 L 739.3 214.2 L 741.9 214.6 L 744.5 215.2 L 747.1 215.4 L 749.7 215.1 L 752.3 214.7 L 754.9 215.0 L 757.5 217.1 L 760.1 220.9 L 762.7 225.9 L 765.3 230.7 L 767.8 234.2 L 770.4 236.0 L 773.0 236.6 L 775.6 236.9 L 778.2 237.1 L 780.8 236.9 L 783.4 235.3 L 786.0 231.6 L 788.6 226.5 L 791.2 221.5 L 793.8 218.5 L 796.4 218.5 L 798.9 220.3 L 801.5 221.9 L 804.1 221.0 L 806.7 217.0 L 809.3 210.9 L 811.9 204.8 L 814.5 199.9 L 817.1 195.8 L 819.7 191.2 L 822.3 184.9 L 824.9 178.0 L 827.5 173.4 L 830.1 174.4 L 832.6 182.6 L 835.2 196.3 L 837.8 211.3 L 840.4 223.7 L 843.0 231.5 L 845.6 236.0 L 848.2 239.9 L 850.8 244.9 L 853.4 250.2 L 856.0 253.3 L 858.6 252.2 L 861.2 247.7 L 863.8 243.1 L 866.3 242.5 L 868.9 247.7 L 871.5 256.8 L 874.1 264.9 L 876.7 267.6 L 879.3 263.0 L 881.9 253.2 L 884.5 241.7 L 887.1 231.3 L 889.7 222.0 L 892.3 212.2 L 894.9 200.4 L 897.5 187.4 L 900.0 176.3 L 902.6 171.0 L 905.2 173.0 L 907.8 180.9 L 910.4 190.5 L 913.0 198.0 L 915.6 201.6 L 918.2 202.4 L 920.8 202.8 L 923.4 204.8 L 926.0 208.3 L 928.6 211.8 L 931.2 213.7 L 933.7 213.9 L 936.3 214.2 L 938.9 217.1 L 941.5 224.0 L 944.1 234.2 L 946.7 245.0 L 949.3 253.2 L 951.9 257.0 L 954.5 256.8 L 957.1 254.3 L 959.7 251.5 L 962.3 248.7 L 964.8 245.0 L 967.4 238.8 L 970.0 229.6 L 972.6 219.2 L 975.2 210.9 L 977.8 207.0 L 980.4 208.0 L 983.0 211.4 L 985.6 213.2 L 988.2 211.1 L 990.8 204.9 L 993.4 197.3 L 996.0 191.1 L 998.5 187.5 L 1001.1 185.4 L 1003.7 182.9 L 1006.3 179.4 L 1008.9 176.4 L 1011.5 177.2 L 1014.1 184.5 L 1016.7 197.8 L 1019.3 213.9 L 1021.9 228.3 L 1024.5 237.8 L 1027.1 242.3 L 1029.7 243.7 L 1032.2 244.6 L 1034.8 246.0 L 1037.4 247.1 L 1040.0 246.2 L 1042.6 242.7 L 1045.2 237.6 L 1047.8 233.6 L 1050.4 232.6 L 1053.0 234.9 L 1055.6 238.7 L 1058.2 241.2 L 1060.8 240.2 L 1063.4 235.5 L 1065.9 228.7 L 1068.5 221.9 L 1071.1 216.1 L 1073.7 211.3 L 1076.3 206.1 L 1078.9 200.1 L 1081.5 193.8 L 1084.1 189.1 L 1086.7 188.1 L 1089.3 191.5 L 1091.9 197.9 L 1094.5 204.8 L 1097.1 209.8 L 1099.6 212.2 L 1102.2 212.9 L 1104.8 213.7 L 1107.4 215.6 L 1110.0 218.4 L 1112.6 220.8 L 1115.2 222.0 L 1117.8 222.0 L 1120.4 222.4 L 1123.0 224.8 L 1125.6 229.8 L 1128.2 236.1 L 1130.7 241.7 L 1133.3 244.5 L 1135.9 244.0 L 1138.5 241.0 L 1141.1 237.2 L 1143.7 233.7 L 1146.3 230.5 L 1148.9 227.2 L 1151.5 223.1 L 1154.1 218.4 L 1156.7 214.3 L 1159.3 211.9 L 1161.9 211.7 L 1164.4 213.0 L 1167.0 214.8 L 1169.6 215.6 L 1172.2 215.2 L 1174.8 213.8 L 1177.4 212.5 L 1180.0 211.8" fill="none" stroke="#35C7FF" stroke-opacity="0.16" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M 716.0 214.5 L 718.6 212.5 L 721.2 211.7 L 723.8 212.2 L 726.4 213.5 L 729.0 214.6 L 731.6 215.0 L 734.1 214.8 L 736.7 214.3 L 739.3 214.2 L 741.9 214.6 L 744.5 215.2 L 747.1 215.4 L 749.7 215.1 L 752.3 214.7 L 754.9 215.0 L 757.5 217.1 L 760.1 220.9 L 762.7 225.9 L 765.3 230.7 L 767.8 234.2 L 770.4 236.0 L 773.0 236.6 L 775.6 236.9 L 778.2 237.1 L 780.8 236.9 L 783.4 235.3 L 786.0 231.6 L 788.6 226.5 L 791.2 221.5 L 793.8 218.5 L 796.4 218.5 L 798.9 220.3 L 801.5 221.9 L 804.1 221.0 L 806.7 217.0 L 809.3 210.9 L 811.9 204.8 L 814.5 199.9 L 817.1 195.8 L 819.7 191.2 L 822.3 184.9 L 824.9 178.0 L 827.5 173.4 L 830.1 174.4 L 832.6 182.6 L 835.2 196.3 L 837.8 211.3 L 840.4 223.7 L 843.0 231.5 L 845.6 236.0 L 848.2 239.9 L 850.8 244.9 L 853.4 250.2 L 856.0 253.3 L 858.6 252.2 L 861.2 247.7 L 863.8 243.1 L 866.3 242.5 L 868.9 247.7 L 871.5 256.8 L 874.1 264.9 L 876.7 267.6 L 879.3 263.0 L 881.9 253.2 L 884.5 241.7 L 887.1 231.3 L 889.7 222.0 L 892.3 212.2 L 894.9 200.4 L 897.5 187.4 L 900.0 176.3 L 902.6 171.0 L 905.2 173.0 L 907.8 180.9 L 910.4 190.5 L 913.0 198.0 L 915.6 201.6 L 918.2 202.4 L 920.8 202.8 L 923.4 204.8 L 926.0 208.3 L 928.6 211.8 L 931.2 213.7 L 933.7 213.9 L 936.3 214.2 L 938.9 217.1 L 941.5 224.0 L 944.1 234.2 L 946.7 245.0 L 949.3 253.2 L 951.9 257.0 L 954.5 256.8 L 957.1 254.3 L 959.7 251.5 L 962.3 248.7 L 964.8 245.0 L 967.4 238.8 L 970.0 229.6 L 972.6 219.2 L 975.2 210.9 L 977.8 207.0 L 980.4 208.0 L 983.0 211.4 L 985.6 213.2 L 988.2 211.1 L 990.8 204.9 L 993.4 197.3 L 996.0 191.1 L 998.5 187.5 L 1001.1 185.4 L 1003.7 182.9 L 1006.3 179.4 L 1008.9 176.4 L 1011.5 177.2 L 1014.1 184.5 L 1016.7 197.8 L 1019.3 213.9 L 1021.9 228.3 L 1024.5 237.8 L 1027.1 242.3 L 1029.7 243.7 L 1032.2 244.6 L 1034.8 246.0 L 1037.4 247.1 L 1040.0 246.2 L 1042.6 242.7 L 1045.2 237.6 L 1047.8 233.6 L 1050.4 232.6 L 1053.0 234.9 L 1055.6 238.7 L 1058.2 241.2 L 1060.8 240.2 L 1063.4 235.5 L 1065.9 228.7 L 1068.5 221.9 L 1071.1 216.1 L 1073.7 211.3 L 1076.3 206.1 L 1078.9 200.1 L 1081.5 193.8 L 1084.1 189.1 L 1086.7 188.1 L 1089.3 191.5 L 1091.9 197.9 L 1094.5 204.8 L 1097.1 209.8 L 1099.6 212.2 L 1102.2 212.9 L 1104.8 213.7 L 1107.4 215.6 L 1110.0 218.4 L 1112.6 220.8 L 1115.2 222.0 L 1117.8 222.0 L 1120.4 222.4 L 1123.0 224.8 L 1125.6 229.8 L 1128.2 236.1 L 1130.7 241.7 L 1133.3 244.5 L 1135.9 244.0 L 1138.5 241.0 L 1141.1 237.2 L 1143.7 233.7 L 1146.3 230.5 L 1148.9 227.2 L 1151.5 223.1 L 1154.1 218.4 L 1156.7 214.3 L 1159.3 211.9 L 1161.9 211.7 L 1164.4 213.0 L 1167.0 214.8 L 1169.6 215.6 L 1172.2 215.2 L 1174.8 213.8 L 1177.4 212.5 L 1180.0 211.8" fill="none" stroke="url(#waveStroke)" stroke-width="2.9" stroke-linecap="round" stroke-linejoin="round"/>
+      <circle cx="709.5" cy="220" r="3.4" fill="#7CE8FF"/>
+      <circle cx="709.5" cy="220" r="8" fill="none" stroke="#7CE8FF" stroke-opacity="0.3"/>
+
+      <!-- signal chain footer -->
+      <line x1="704" y1="306" x2="1188" y2="306" stroke="#8DD8FF" stroke-opacity="0.1"/>
+      <text x="710" y="332" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="12.4" font-weight="500" letter-spacing="1.5" fill="#6F9FBE">MIC  →  HPF  →  AGC  →  EQ  →  LIMIT</text>
+      <circle cx="1178" cy="327" r="3.1" fill="#66E8CB"/>
+      <text x="1167" y="332" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="12.2" letter-spacing="1.4" fill="#4F86A6">CHAIN / 01</text>
+    </g>
   </g>
 </svg>
